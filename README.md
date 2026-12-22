@@ -7,23 +7,23 @@ one JavaScript file. Open `index.html` in a browser and it works.
 
 | File | What it is |
 |---|---|
-| `index.html` | All the content. Spots you are likely to change are marked `EDIT ME`. |
+| `index.html` | All the content. Every editable spot is marked `EDIT ME`. |
 | `styles.css` | All the styling. Colours are at the top in `:root`. |
-| `script.js` | The "Copy email address" button. |
-| `images/` | Project screenshots. |
-| `resume.pdf`, `resume.html` | The résumé and the page it is made from. |
+| `script.js` | Mobile menu, scroll animations, active nav link, copy-email. |
+| `cat.js` | The robot cat that lives behind the page, and its basket. Tuning knobs at the top. |
 | `404.html` | Shown when someone hits a bad URL. |
-| `cat.js` | The robot cat from the previous design. No page loads it. |
 | `.nojekyll` | Tells GitHub Pages to serve files as-is. |
 
 ## Editing
 
-Edit the text in `index.html`. Each project is one `<article class="project">`;
-copy one to add another.
+Search `index.html` for `EDIT ME` — that marks everything you need to change:
+name, bio, projects, skills, timeline, email, and social links.
 
-The site is dark only and uses the colours of GitHub's Primer design system
-with the Mona Sans typeface. To change the colours, edit the `:root` block at
-the top of `styles.css`.
+To change the colours, edit the `:root` block at the top of `styles.css`.
+The site is dark only. `--accent` is the colour that changes the site's
+character most.
+
+Drop your CV in next to `index.html` as `resume.pdf` and the Résumé button works.
 
 ## Previewing locally
 
