@@ -5,557 +5,216 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <!-- ============================================================
-     EDIT ME: title + description show up in Google results and
-     when someone pastes your link into Slack / LinkedIn / WhatsApp.
-     ============================================================ -->
-  <title>Abu Zafar Mohammad Saleh Billah Mishkat — Software &amp; Data</title>
+  <!-- EDIT ME: title and description show up in Google results and link previews. -->
+  <title>Abu Zafar Mohammad Saleh Billah Mishkat, full-stack developer</title>
   <meta name="description"
-    content="Portfolio of Abu Zafar Mohammad Saleh Billah Mishkat — software engineering and data/ML projects.">
-
-  <meta property="og:title" content="Abu Zafar Mohammad Saleh Billah Mishkat — Software &amp; Data">
+    content="Full-stack developer in Dhaka working on web products and applied AI. Selected work, experience and contact details.">
+  <meta property="og:title" content="Abu Zafar Mohammad Saleh Billah Mishkat, full-stack developer">
   <meta property="og:description"
-    content="Portfolio of Abu Zafar Mohammad Saleh Billah Mishkat — software engineering and data/ML projects.">
+    content="Full-stack developer in Dhaka working on web products and applied AI. Selected work, experience and contact details.">
   <meta property="og:type" content="website">
-  <!-- EDIT ME: replace with your real URL once it is live -->
   <meta property="og:url" content="https://mishkat2025.github.io/">
-
-  <meta name="theme-color" content="#0c0d0e">
+  <meta name="theme-color" content="#0d1117">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap"
+  <link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@100..125,400..700&amp;display=swap"
     rel="stylesheet">
-
   <link rel="stylesheet" href="styles.css">
-
-  <!-- Runs before the page paints: marks that JS is alive, so the fade-in
-       animations are allowed to start hidden. Without this, a visitor with
-       JS off would see a blank page. -->
-  <script>
-    document.documentElement.classList.add("js");
-  </script>
 </head>
 
 <body>
-
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header" id="siteHeader">
+  <header class="site-header">
     <div class="wrap header-inner">
-      <div class="brand-group">
-        <!-- EDIT ME: your name -->
-        <a class="brand" href="#top">
-          <span class="dot" aria-hidden="true"></span>
-          <span class="brand-name">Abu Zafar Mohammad Saleh Billah Mishkat</span>
-          <!-- Shorter form for phones, where the full name doesn't fit -->
-          <span class="brand-short">Abu Zafar Md. S. B. Mishkat</span>
-        </a>
-        <span class="status-chip">
-          <span class="dot dot-pulse" aria-hidden="true"></span>
-          Available for opportunities
-        </span>
-      </div>
-
-      <nav class="nav" id="nav" aria-label="Main">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#path">Path</a>
+      <a class="brand" href="#top">Abu Zafar Mohammad Saleh Billah Mishkat</a>
+      <nav class="nav" aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#background">Background</a>
         <a href="#contact">Contact</a>
+        <a href="https://github.com/mishkat2025">GitHub</a>
       </nav>
-
-      <div class="header-actions">
-        <a class="btn-mini" href="resume.pdf">Résumé</a>
-        <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false"
-          aria-controls="nav">
-          <svg class="i-menu" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M4 7h16M4 12h16M4 17h16" />
-          </svg>
-          <svg class="i-close" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M6 6l12 12M18 6 6 18" />
-          </svg>
-        </button>
-      </div>
     </div>
   </header>
 
   <main id="main">
 
-    <!-- ===================== HERO ===================== -->
-    <section class="hero" id="top">
-      <div class="hero-glow" aria-hidden="true"></div>
-
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow reveal">
-            <span class="dot dot-pulse" aria-hidden="true"></span>
-            <!-- EDIT ME: or delete this whole line if you are not looking -->
-            Freelance Web &amp; Software Developer · AI &amp; Data Enthusiast
-          </p>
-
-          <!-- EDIT ME: the one-line version of you. Plain beats clever. -->
-          <h1 class="reveal">I turn your ideas into reality, creating solutions that truly reflect your vision.</h1>
-
-          <p class="lede reveal">
-            <!-- EDIT ME: 2-3 sentences. What you do, what you are studying or working
-               on, and what you want next. Recruiters read roughly this much. -->
-            I am a final-year Computer Science student at East West University, working across full-stack
-            development and applied machine learning. Recently, I built a fully operational student management
-            system for a respected English-medium teacher. I have also been building
-            retrieval systems and small tools that make messy data usable. I am
-            looking for a role where I can ship real things and learn from people
-            who are better than me.
-          </p>
-
-          <div class="hero-actions reveal">
-            <div class="cta-row">
-              <a class="btn btn-primary" href="#projects">See my work</a>
-              <!-- EDIT ME: drop your CV in as resume.pdf next to index.html -->
-              <a class="btn" href="resume.pdf">Résumé</a>
-            </div>
-
-            <ul class="inline-links hero-links" aria-label="Elsewhere">
-              <!-- EDIT ME: all three links -->
-              <li><a href="https://github.com/mishkat2025" target="_blank" rel="noopener">GitHub</a></li>
-              <li><a href="https://www.linkedin.com/in/saleh-billah/" target="_blank" rel="noopener">LinkedIn</a></li>
-              <li><a href="mailto:sbmishkat10@gmail.com">Email</a></li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- Terminal card. Purely a summary of facts that appear elsewhere
-             on the page, so keep it in sync if those change. -->
-        <div class="terminal reveal">
-          <div class="term-bar">
-            <div class="term-title">
-              <span class="light light-r" aria-hidden="true"></span>
-              <span class="light light-y" aria-hidden="true"></span>
-              <span class="light light-g" aria-hidden="true"></span>
-              <span class="term-file">mishkat-workbench ~ bash</span>
-            </div>
-            <span class="term-live"><span class="dot dot-ping" aria-hidden="true"></span>live</span>
-          </div>
-
-          <div class="term-body">
-            <div class="t-comment">// active developer stack initialized</div>
-            <div class="t-line">
-              <span class="t-prompt">$</span>
-              <span class="t-cmd">fetch-profile --target="Abu Zafar Md. S. B. Mishkat"</span>
-            </div>
-
-            <!-- EDIT ME: keep these lines true -->
-            <div class="t-output">
-              <div class="t-ok">&#10003; Current Status: Final-year CSE @ EWU</div>
-              <div>&#10003; Production: Student Management System (React, Node, PM2, Nginx)</div>
-              <div>&#10003; Research: RAG Pipeline</div>
-              <div class="t-ok-soft">&#10003; Focus: Full-Stack Development &amp; Applied AI/ML</div>
-            </div>
-
-            <div class="t-line">
-              <span class="t-prompt">$</span>
-              <span class="t-cmd-dim">ready-to-ship --mode=production</span>
-              <span class="t-cursor" aria-hidden="true"></span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== ABOUT ===================== -->
-    <section class="section" id="about">
-      <div class="wrap">
-        <div class="about-grid">
-          <div>
-            <div class="section-head reveal">
-              <span class="num">[ 01 ]</span>
-              <h2>About</h2>
-            </div>
-
-            <div class="prose reveal">
-              <!-- EDIT ME: the human paragraphs. How you got here, what you like,
-                 what you are actually good at. Write like you talk. -->
-              <p>
-                I've been interested in web and software development since long before I formally studied computer
-                science. I enjoy building things that are not only functional but also thoughtfully designed, and I'm
-                always curious about how things work beneath the surface.
-              </p>
-              <p>
-                I've worked across the development stack, from React front ends and MERN backends to SQL and NoSQL
-                databases, and I deploy applications manually with PM2 and Nginx. I've deliberately learned the
-                technologies behind what I build so I can understand, troubleshoot, and take control of the systems I
-                work with.
-              </p>
-              <p>
-                With AI becoming an increasingly important part of development, I see it as a tool rather than a
-                substitute for understanding. I use AI to automate, explore, and move faster, while relying on my own
-                technical knowledge to evaluate its output, catch mistakes, and make the final decisions.
-              </p>
-            </div>
-          </div>
-
-          <aside class="dossier reveal" aria-label="Quick facts">
-            <div class="dossier-head">
-              <span>Quick Index · Dossier</span>
-              <span class="dot" aria-hidden="true"></span>
-            </div>
-
-            <dl>
-              <div class="fact">
-                <dt>Education</dt>
-                <dd class="fact-v">BSc in Computer Science &amp; Engineering</dd>
-                <dd class="fact-sub">East West University · Final Year · Major in Data Science &amp; AI</dd>
-              </div>
-              <div class="fact">
-                <dt>Based in</dt>
-                <dd class="fact-v">Dhaka, Bangladesh</dd>
-              </div>
-              <div class="fact">
-                <dt>Focus</dt>
-                <dd class="fact-v">Full-Stack Development · AI/ML</dd>
-              </div>
-              <div class="fact">
-                <dt>Learning</dt>
-                <dd class="fact-v fact-accent">Advanced AI · RAG · LLMs</dd>
-              </div>
-            </dl>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== PROJECTS ===================== -->
-    <section class="section" id="projects">
-      <div class="wrap">
-        <div class="section-head section-head-split reveal">
-          <div class="section-title">
-            <span class="num">[ 02 ]</span>
-            <h2>Selected work</h2>
-          </div>
-          <p class="section-note">
-            <!-- EDIT ME: one line that covers every project below -->
-            Three things I've built end to end: a production student management
-            platform for teachers and students, a RAG assistant that answers
-            questions from the university bulletin, and an interactive site that
-            animates computer science concepts step by step.
-          </p>
-        </div>
-
-        <!-- ============================================================
-             EDIT ME: each <article class="case"> is one project.
-             Copy one to add another; the number (01, 02...) is in .case-meta.
-             ============================================================ -->
-        <div class="cases">
-
-          <article class="case reveal">
-            <div class="case-side">
-              <div class="case-meta">
-                <span class="case-idx">01</span>
-                <span aria-hidden="true">—</span>
-                <span class="case-year">2026</span>
-              </div>
-              <h3>Cooked by Ador — Student Management System</h3>
-              <ul class="tags" aria-label="Technologies">
-                <li>React</li>
-                <li>Node.js</li>
-                <li>Express</li>
-                <li>MongoDB</li>
-                <li>Nginx</li>
-                <li>PM2</li>
-              </ul>
-              <div class="case-links">
-                <a href="https://CookedByAdor.com" target="_blank" rel="noopener">Live site →</a>
-              </div>
-            </div>
-
-            <div class="case-body">
-              <h4 class="label">Overview</h4>
-              <p class="case-what">
-                A full-stack student management system built for a teacher to manage
-                students, courses, attendance, assignments, materials, announcements,
-                grades, and student progress. The system supports distinct teacher and
-                teaching-assistant roles, while students can access their courses,
-                download materials, submit assignments, track their progress, and
-                download grade reports.
-              </p>
-
-              <div class="learned">
-                <h4 class="label label-accent">What I learned</h4>
-                <p>
-                  Building and maintaining a real-world system taught me how to design
-                  role-based access, manage files and data, handle authentication,
-                  build production-ready features, and deploy and maintain a full-stack
-                  application.
-                </p>
-              </div>
-            </div>
-          </article>
-
-          <article class="case reveal">
-            <div class="case-side">
-              <div class="case-meta">
-                <span class="case-idx">02</span>
-                <span aria-hidden="true">—</span>
-                <span class="case-year">2026</span>
-              </div>
-              <h3>EWU Bulletin — RAG Assistant</h3>
-              <ul class="tags" aria-label="Technologies">
-                <li>Python</li>
-                <li>ChromaDB</li>
-                <li>BM25</li>
-                <li>LM Studio</li>
-                <li>Gemma</li>
-                <li>RAG</li>
-              </ul>
-              <div class="case-links">
-                <a href="https://github.com/mishkat2025/rag-project-bluebook" target="_blank" rel="noopener">Source →</a>
-              </div>
-            </div>
-
-            <div class="case-body">
-              <h4 class="label">Overview</h4>
-              <p class="case-what">
-                A retrieval-augmented question-answering system built to answer questions
-                from the East West University bulletin. The system combines semantic
-                retrieval with BM25 lexical search to find relevant information before
-                passing the context to a locally running language model.
-              </p>
-
-              <div class="learned">
-                <h4 class="label label-accent">What I learned</h4>
-                <p>
-                  Building the system gave me hands-on experience with document retrieval,
-                  embeddings, hybrid search, context construction, and integrating local
-                  LLMs into an end-to-end RAG pipeline.
-                </p>
-              </div>
-            </div>
-          </article>
-
-          <article class="case reveal">
-            <div class="case-side">
-              <div class="case-meta">
-                <span class="case-idx">03</span>
-                <span aria-hidden="true">—</span>
-                <span class="case-year">2026</span>
-              </div>
-              <h3>CS² for Everyone — Computer Science Simulations</h3>
-              <ul class="tags" aria-label="Technologies">
-                <li>React</li>
-                <li>TypeScript</li>
-                <li>Vite</li>
-                <li>Tailwind CSS</li>
-                <li>Vitest</li>
-                <li>Cloudflare Workers</li>
-              </ul>
-              <div class="case-links">
-                <a href="https://cs2-everyone.sbmishkat10.workers.dev" target="_blank" rel="noopener">Live site →</a>
-                <a href="https://github.com/mishkat2025/cs2_everyone" target="_blank" rel="noopener">Source →</a>
-              </div>
-            </div>
-
-            <div class="case-body">
-              <h4 class="label">Overview</h4>
-              <p class="case-what">
-                An interactive web app that shows how computer science concepts work,
-                one step at a time. It covers 28 topics: classical ciphers, RSA,
-                Diffie-Hellman and SHA-256, sorting and searching algorithms, stacks,
-                queues, linked lists, trees and heaps, and breadth-first and depth-first
-                graph search. Each step is animated beside code in Python, Java, C++ or C,
-                and the cryptography pages let you switch sides and break the cipher the
-                way an attacker would.
-              </p>
-
-              <div class="learned">
-                <h4 class="label label-accent">What I learned</h4>
-                <p>
-                  Showing every step meant implementing each algorithm from scratch,
-                  including SHA-256, and checking it against worked examples and official
-                  test vectors. Keeping the logic separate from the interface, where each
-                  algorithm returns a trace of its steps and the page only replays it,
-                  made all of it testable without a browser.
-                </p>
-              </div>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== SKILLS ===================== -->
-    <section class="section" id="skills">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <span class="num">[ 03 ]</span>
-          <h2>Tools I reach for</h2>
-        </div>
-
-        <p class="skills-scale reveal">
-          Self-assessed on five steps:
-          <span>Learning</span> · <span>Basic</span> · <span>Intermediate</span> ·
-          <span>Proficient</span> · <span>Advanced</span>
+    <!-- ===================== INTRO ===================== -->
+    <section class="wrap hero" id="top">
+      <!-- EDIT ME: the one-line version of you. Plain beats clever. -->
+      <h1>Full-stack developer working on web products and applied AI</h1>
+      <div class="hero-body">
+        <p class="lede">
+          I’m a final-year Computer Science student at East West University in Dhaka. I built and maintain the student
+          portal a coaching business runs on, and I work on retrieval systems that answer questions from long documents.
         </p>
-
-        <!-- EDIT ME: be honest here. Anything listed is fair game in an interview.
-             Each skill has a data-level from 1 to 5, which fills the bar,
-             and a word to match:
-               1 Learning · 2 Basic · 3 Intermediate · 4 Proficient · 5 Advanced -->
-        <div class="skills">
-
-          <div class="skill-group reveal">
-            <h3>Languages</h3>
-            <ul>
-              <li data-level="4"><span class="skill-name">Python</span><span class="skill-tier">Proficient</span></li>
-              <li data-level="4"><span class="skill-name">C/C++</span><span class="skill-tier">Proficient</span></li>
-              <li data-level="3"><span class="skill-name">JavaScript</span><span class="skill-tier">Intermediate</span></li>
-              <li data-level="2"><span class="skill-name">Java</span><span class="skill-tier">Basic</span></li>
-              <li data-level="2"><span class="skill-name">SQL</span><span class="skill-tier">Basic</span></li>
-            </ul>
-          </div>
-
-          <div class="skill-group reveal">
-            <h3>Web &amp; Backend</h3>
-            <ul>
-              <li data-level="3"><span class="skill-name">React</span><span class="skill-tier">Intermediate</span></li>
-              <li data-level="3"><span class="skill-name">Node.js</span><span class="skill-tier">Intermediate</span></li>
-              <li data-level="3"><span class="skill-name">REST APIs</span><span class="skill-tier">Intermediate</span></li>
-              <li data-level="2"><span class="skill-name">PostgreSQL</span><span class="skill-tier">Basic</span></li>
-              <li data-level="2"><span class="skill-name">MongoDB</span><span class="skill-tier">Basic</span></li>
-            </ul>
-          </div>
-
-          <div class="skill-group reveal">
-            <h3>AI &amp; Data</h3>
-            <ul>
-              <li data-level="4"><span class="skill-name">Machine Learning</span><span class="skill-tier">Proficient</span></li>
-              <li data-level="3"><span class="skill-name">PyTorch</span><span class="skill-tier">Intermediate</span></li>
-              <li data-level="3"><span class="skill-name">Pandas</span><span class="skill-tier">Intermediate</span></li>
-              <li data-level="3"><span class="skill-name">Transformers</span><span class="skill-tier">Intermediate</span></li>
-              <li data-level="2"><span class="skill-name">LLMs &amp; RAG</span><span class="skill-tier">Basic</span></li>
-            </ul>
-          </div>
-
-          <div class="skill-group reveal">
-            <h3>Tools &amp; Systems</h3>
-            <ul>
-              <li data-level="3"><span class="skill-name">Git &amp; GitHub</span><span class="skill-tier">Intermediate</span></li>
-              <li data-level="3"><span class="skill-name">Coolify</span><span class="skill-tier">Intermediate</span></li>
-              <li data-level="2"><span class="skill-name">Docker</span><span class="skill-tier">Basic</span></li>
-              <li data-level="2"><span class="skill-name">PM2 &amp; Nginx</span><span class="skill-tier">Basic</span></li>
-              <li data-level="2"><span class="skill-name">Linux</span><span class="skill-tier">Basic</span></li>
-            </ul>
-          </div>
-
+        <div class="actions">
+          <a class="btn btn-primary" href="mailto:sbmishkat10@gmail.com">Email me</a>
+          <a class="btn" href="resume.pdf">View résumé</a>
         </div>
+        <!-- EDIT ME: delete this line when you are not looking -->
+        <p class="availability">Open to full-time roles and freelance projects.</p>
       </div>
     </section>
 
-    <!-- ===================== PATH ===================== -->
-    <section class="section" id="path">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <span class="num">[ 04 ]</span>
-          <h2>Path so far</h2>
+    <!-- ===================== WORK =====================
+         EDIT ME: each <article class="project"> is one project. -->
+    <section class="wrap section" id="work">
+      <h2>Selected work</h2>
+
+      <article class="project">
+        <a class="shot" href="https://cookedbyador.com/demo">
+          <img src="images/student-portal.webp" width="1268" height="720"
+            alt="Attendance page of the student portal, with class totals above a dated list of present and absent marks">
+        </a>
+        <div class="project-text">
+          <h3>Cooked by Ador student portal</h3>
+          <p>
+            A coaching business needed one place to run its courses and keep parents informed. I took the system from
+            requirements to launch, and I still maintain it.
+          </p>
+          <p>
+            Teachers, teaching assistants and students each get their own access. It covers attendance, assignments,
+            grades, payments and downloadable reports.
+          </p>
+          <dl class="meta">
+            <div><dt>Role</dt><dd>Freelance developer, 2026 to present</dd></div>
+            <div><dt>Built with</dt><dd>React, Node.js, Express, MongoDB, Nginx, PM2</dd></div>
+          </dl>
+          <p class="links">
+            <a href="https://cookedbyador.com">Visit the site</a>
+            <a href="https://cookedbyador.com/demo">Try the student demo</a>
+          </p>
         </div>
+      </article>
 
-        <!-- Add class="is-current" to an <li> to give it the green "ongoing" marker. -->
-        <ol class="timeline">
+      <article class="project">
+        <a class="shot" href="https://cs2-everyone.sbmishkat10.workers.dev">
+          <img src="images/cs2-for-everyone.webp" width="1600" height="908" loading="lazy"
+            alt="CS² for Everyone home page, with a quick sort running as an animated bar chart">
+        </a>
+        <div class="project-text">
+          <h3>CS² for Everyone</h3>
+          <p>
+            An interactive site that plays computer science concepts one step at a time. It has 149 simulations across
+            cryptography, security, data structures and algorithms.
+          </p>
+          <p>
+            Every algorithm is written from scratch and highlights the matching line in Python, Java, C++ or C. The
+            modern ciphers are checked against official test vectors.
+          </p>
+          <dl class="meta">
+            <div><dt>Role</dt><dd>Personal project, 2026</dd></div>
+            <div><dt>Built with</dt><dd>React, TypeScript, Vite, Tailwind CSS, Cloudflare Workers</dd></div>
+          </dl>
+          <p class="links">
+            <a href="https://cs2-everyone.sbmishkat10.workers.dev">Visit the site</a>
+            <a href="https://github.com/mishkat2025/cs2_everyone">View the source</a>
+          </p>
+        </div>
+      </article>
 
-          <li class="reveal">
-            <span class="t-when">2027</span>
-            <div class="t-body">
-              <h3>BSc in Computer Science &amp; Engineering</h3>
-              <p>
-                Completing my undergraduate degree at East West University,
-                majoring in Data Science &amp; AI, with additional coursework in
-                software engineering.
-              </p>
-            </div>
-          </li>
+      <article class="project">
+        <!-- Figures come from the evaluation table in the project's README. -->
+        <div class="results">
+          <table>
+            <caption>Tested on 84 questions worded the way students ask them</caption>
+            <tbody>
+              <tr>
+                <th scope="row">Answerable questions answered correctly</th>
+                <td>40 of 43</td>
+              </tr>
+              <tr>
+                <th scope="row">Unanswerable questions declined cleanly</th>
+                <td>40 of 41</td>
+              </tr>
+              <tr>
+                <th scope="row">Unanswerable questions given an invented fact</th>
+                <td>0 of 41</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="project-text">
+          <h3>EWU Bulletin assistant</h3>
+          <p>
+            A chatbot that answers questions from East West University’s 524-page undergraduate bulletin and cites the
+            pages it used. The language model runs entirely on a local machine.
+          </p>
+          <p>
+            It combines semantic and keyword search, re-ranks the results, and declines when the bulletin doesn’t hold
+            the answer.
+          </p>
+          <dl class="meta">
+            <div><dt>Role</dt><dd>Personal project, 2026</dd></div>
+            <div><dt>Built with</dt><dd>Python, ChromaDB, BM25, Gemma, LM Studio, Docker</dd></div>
+          </dl>
+          <p class="links">
+            <a href="https://github.com/mishkat2025/rag-project-bluebook">View the source</a>
+          </p>
+        </div>
+      </article>
+    </section>
 
-          <li class="reveal is-current">
-            <span class="t-when">2026 &ndash; now</span>
-            <div class="t-body">
-              <h3>Software Development · Ador Coaching</h3>
-              <p>
-                Working on a real-world student portal, developing and maintaining
-                full-stack features across React, Node.js, databases, authentication,
-                file uploads, payments, and production deployment.
-              </p>
-            </div>
-          </li>
+    <!-- ===================== BACKGROUND ===================== -->
+    <section class="wrap section" id="background">
+      <h2>Background</h2>
 
-          <li class="reveal is-current">
-            <span class="t-when">2026 &ndash; now</span>
-            <div class="t-body">
-              <h3>Exploring AI, LLMs &amp; RAG</h3>
-              <p>
-                Expanding from traditional software development into AI systems,
-                working with LLMs, embeddings, vector search, and retrieval-augmented
-                generation through practical projects.
-              </p>
-            </div>
-          </li>
+      <div class="row">
+        <h3>About</h3>
+        <div class="row-body prose">
+          <p>
+            I’ve been interested in web and software development since long before I formally studied computer science. I
+            like knowing how things work beneath the surface, so I learn the technology under each tool well enough to
+            troubleshoot it and own it in production.
+          </p>
+          <p>
+            I use AI to automate, explore and move faster, and rely on my own technical knowledge to evaluate its output,
+            catch mistakes and make the final decisions.
+          </p>
+        </div>
+      </div>
 
-          <li class="reveal">
-            <span class="t-when">Next</span>
-            <div class="t-body">
-              <h3>Master's · Software / AI · Industry</h3>
-              <p>
-                Planning to pursue a master's degree while continuing to gain
-                professional experience and build practical systems at the
-                intersection of software engineering and AI.
-              </p>
-            </div>
-          </li>
+      <div class="row">
+        <h3>Experience</h3>
+        <div class="row-body entry">
+          <h4>Freelance full-stack developer, Cooked by Ador</h4>
+          <p class="when">2026 to present</p>
+          <p>Development, deployment and ongoing maintenance of a live student portal on a self-managed server.</p>
+        </div>
+      </div>
 
-        </ol>
+      <div class="row">
+        <h3>Education</h3>
+        <div class="row-body entry">
+          <h4>BSc in Computer Science and Engineering, East West University</h4>
+          <p class="when">Expected 2027</p>
+          <p>Major in Data Science and AI, with additional coursework in software engineering.</p>
+        </div>
+      </div>
+
+      <!-- EDIT ME: anything listed is fair game in an interview. -->
+      <div class="row">
+        <h3>Skills</h3>
+        <dl class="row-body skills">
+          <div><dt>Languages</dt><dd>Python, C/C++, JavaScript, TypeScript, SQL, Java</dd></div>
+          <div><dt>Web and backend</dt><dd>React, Node.js, Express, REST APIs, MongoDB, PostgreSQL</dd></div>
+          <div><dt>AI and data</dt><dd>Machine learning, PyTorch, Pandas, Transformers, RAG, ChromaDB</dd></div>
+          <div><dt>Deployment</dt><dd>Git, Docker, Linux, Nginx, PM2, Coolify</dd></div>
+        </dl>
       </div>
     </section>
 
     <!-- ===================== CONTACT ===================== -->
-    <section class="section contact" id="contact">
-      <div class="wrap">
-        <div class="contact-inner">
-          <div class="section-head reveal">
-            <span class="num">[ 05 ]</span>
-            <h2>Get in touch</h2>
-          </div>
-
-          <p class="contact-lede reveal">
-            <!-- EDIT ME -->
-            I read everything and reply to most things. If you are hiring, or you just
-            want to talk about something I built, email is the fastest way.
-          </p>
-
-          <div class="contact-actions reveal">
-            <!-- EDIT ME: your address, in all three places below -->
-            <a class="btn btn-primary" href="mailto:sbmishkat10@gmail.com">
-              <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true">
-                <rect x="3" y="5" width="18" height="14" rx="1.5" />
-                <path d="m3.5 6.5 8.5 6.5 8.5-6.5" />
-              </svg>
-              sbmishkat10@gmail.com
-            </a>
-            <button class="btn" type="button" id="copyEmail" data-email="sbmishkat10@gmail.com">
-              <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true">
-                <rect x="8" y="8" width="12" height="12" rx="1.5" />
-                <path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8" />
-              </svg>
-              <span class="copy-label">Copy address</span>
-            </button>
-          </div>
-
-          <div class="elsewhere reveal">
-            <span>Find me elsewhere:</span>
-            <ul class="inline-links" aria-label="Elsewhere">
-              <li><a href="https://github.com/mishkat2025" target="_blank" rel="noopener">GitHub</a></li>
-              <li><a href="https://www.linkedin.com/in/saleh-billah" target="_blank" rel="noopener">LinkedIn</a></li>
-            </ul>
-          </div>
-        </div>
+    <section class="wrap section contact" id="contact">
+      <h2>Contact</h2>
+      <div>
+        <p class="lede">If you’re hiring, or want to talk about something I built, email is the fastest way to reach me.</p>
+        <p class="email"><a href="mailto:sbmishkat10@gmail.com">sbmishkat10@gmail.com</a></p>
+        <button class="btn" type="button" id="copyEmail" data-email="sbmishkat10@gmail.com">
+          <span aria-live="polite">Copy email address</span>
+        </button>
       </div>
     </section>
 
@@ -563,20 +222,16 @@
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <div class="footer-meta">
-        <!-- EDIT ME -->
-        <span class="footer-copy">&copy; <span id="year">2027</span> Abu Zafar Mohammad Saleh Billah Mishkat</span>
-        <span class="footer-note">Dhaka, Bangladesh · UTC+6 — Hosted on GitHub Pages.</span>
-      </div>
-      <ul class="footer-links">
-        <li><a href="https://github.com/mishkat2025" target="_blank" rel="noopener">GitHub</a></li>
-        <li><a href="https://www.linkedin.com/in/saleh-billah/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <p>Dhaka, Bangladesh (UTC+6)</p>
+      <ul>
+        <li><a href="https://github.com/mishkat2025">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/saleh-billah/">LinkedIn</a></li>
+        <li><a href="resume.pdf">Résumé</a></li>
       </ul>
     </div>
   </footer>
 
   <script src="script.js"></script>
-  <script src="cat.js"></script>
 </body>
 
 </html>
